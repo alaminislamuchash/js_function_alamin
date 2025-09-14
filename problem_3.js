@@ -7,6 +7,6 @@ function findnumber(num) {
   }
   return number;
 }
-const number1 = [100, 100];
+const number1 = [100, -100];
 const result = findnumber(number1);
 console.log(result);

@@ -1,6 +1,6 @@
 /* 30 আর 50 এর মধ্যে বড় সংখ্যা বের করো। */
 function findnumber(num) {
-  let number = num[0];
+  let number = [];
   for (let value of num) {
     if (value > number) {
       number = value;
